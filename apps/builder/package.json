@@ -108,7 +108,7 @@
     "mammoth": "^1.7.0",
     "numbro": "^2.4.0",
     "overlap-area": "^1.1.0",
-    "papaparse": "^5.4.1",
+    "papaparse": "^5.7.1",
     "pdfjs-dist": "2.16.105",
     "qrcode.react": "^3.1.0",
     "qs": "^6.11.2",
