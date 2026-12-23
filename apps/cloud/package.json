@@ -36,7 +36,7 @@
     "@illa-public/user-role-utils": "workspace:*",
     "@illa-public/utils": "workspace:*",
     "@reduxjs/toolkit": "^2.0.1",
-    "axios": "^1.6.2",
+    "axios": "^1.22.0",
     "dayjs": "^1.11.10",
     "fuse.js": "^6.6.2",
     "i18next": "^23.7.6",
